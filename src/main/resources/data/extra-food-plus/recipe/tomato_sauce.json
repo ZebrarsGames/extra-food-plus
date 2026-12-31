@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:sugar",
+    "B": "minecraft:bowl",
+    "C": "minecraft:beetroot"
+  },
+  "pattern": [
+    "CA",
+    " B"
+  ],
+  "result": {
+    "id": "extra-food-plus:tomato_sauce",
+    "count": 1
+  }
+}

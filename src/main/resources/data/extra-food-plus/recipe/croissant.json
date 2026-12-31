@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:bread",
+    "B": "minecraft:cocoa_beans",
+    "C": "minecraft:sugar"
+  },
+  "pattern": [
+    "CA",
+    " B"
+  ],
+  "result": {
+    "id": "extra-food-plus:croissant",
+    "count": 1
+  }
+}

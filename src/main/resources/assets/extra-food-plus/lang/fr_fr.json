@@ -1,0 +1,19 @@
+{
+  "item.extra-food-plus.loaf": "Baguette",
+  "item.extra-food-plus.apple_pie": "Tarte aux pommes",
+  "item.extra-food-plus.carrot_soup": "Soupe de carottes",
+  "item.extra-food-plus.sushi": "Sushi",
+  "item.extra-food-plus.tomato_sauce": "Sauce tomate",
+  "item.extra-food-plus.flapjack": "Pancake",
+  "item.extra-food-plus.cheese": "Fromage",
+  "item.extra-food-plus.pizza": "Pizza",
+  "item.extra-food-plus.tiramisu": "Tiramisu",
+  "item.extra-food-plus.sandwich": "Sandwich",
+  "item.extra-food-plus.toast": "Toast",
+  "item.extra-food-plus.croissant": "Croissant",
+  "item.extra-food-plus.cremebrulee": "Crème brûlée",
+  "item.extra-food-plus.vanilla": "Vanille",
+  "item.extra-food-plus.macaron": "Macaron",
+  "item.extra-food-plus.flour": "Farine",
+  "item.extra-food-plus.powdered_sugar": "Sucre glace"
+}

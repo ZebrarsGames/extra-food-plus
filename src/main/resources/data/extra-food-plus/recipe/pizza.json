@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "extra-food-plus:flapjack",
+    "B": "extra-food-plus:cheese",
+    "C": "extra-food-plus:tomato_sauce"
+  },
+  "pattern": [
+    "BCB",
+    "CAC",
+    "BCB"
+  ],
+  "result": {
+    "id": "extra-food-plus:pizza",
+    "count": 1
+  }
+}

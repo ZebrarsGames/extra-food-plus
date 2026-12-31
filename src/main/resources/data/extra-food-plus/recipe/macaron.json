@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "extra-food-plus:flour",
+    "B": "extra-food-plus:powdered_sugar",
+    "C": "minecraft:sugar",
+    "D": "minecraft:egg"
+  },
+  "pattern": [
+    "BBB",
+    "ACA",
+    "DDD"
+  ],
+  "result": {
+    "id": "extra-food-plus:macaron",
+    "count": 1
+  }
+}

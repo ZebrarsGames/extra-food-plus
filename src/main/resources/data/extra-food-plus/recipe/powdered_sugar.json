@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sugar"
+  ],
+  "result": {
+    "count": 9,
+    "id": "extra-food-plus:powdered_sugar"
+  }
+}

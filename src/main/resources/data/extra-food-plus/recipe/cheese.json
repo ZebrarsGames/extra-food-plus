@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:milk_bucket",
+    "B": "minecraft:sugar"
+  },
+  "pattern": [
+    "AB"
+  ],
+  "result": {
+    "id": "extra-food-plus:cheese",
+    "count": 1
+  }
+}

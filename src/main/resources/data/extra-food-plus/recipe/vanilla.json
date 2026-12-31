@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:stick",
+    "B": "minecraft:sugar"
+  },
+  "pattern": [
+    "B B",
+    " A "
+  ],
+  "result": {
+    "id": "extra-food-plus:vanilla",
+    "count": 1
+  }
+}

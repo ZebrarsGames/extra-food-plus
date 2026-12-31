@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:carrot",
+    "B": "minecraft:bowl"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    " B "
+  ],
+  "result": {
+    "id": "extra-food-plus:carrot_soup",
+    "count": 1
+  }
+}

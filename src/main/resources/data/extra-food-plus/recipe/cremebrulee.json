@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:egg",
+    "B": "extra-food-plus:vanilla",
+    "C": "minecraft:sugar",
+    "D": "minecraft:bowl"
+  },
+  "pattern": [
+    "CBC",
+    "AAA",
+    " D "
+  ],
+  "result": {
+    "id": "extra-food-plus:cremebrulee",
+    "count": 1
+  }
+}
